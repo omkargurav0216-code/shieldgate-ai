@@ -3,3 +3,6 @@ __pycache__/
 *.sqlite3
 .venv/
 .env
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
